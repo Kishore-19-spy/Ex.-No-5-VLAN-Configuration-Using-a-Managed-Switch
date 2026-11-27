@@ -1,5 +1,4 @@
-## Ex. No: 5  VLAN Configuration Using a Managed Switch
-Date:
+## Ex. No: 4  VLAN Configuration Using a Managed Switch
 ________________________________________
 # Objective
 To configure Virtual Local Area Networks (VLANs) on a managed switch and verify that hosts within the same VLAN can communicate while others cannot.
@@ -15,7 +14,8 @@ Description:<br>
 •	PC0 and PC1 are assigned to VLAN 10.<br>
 •	PC2 and PC3 are assigned to VLAN 20.<br>
 •	All PCs are connected to different ports on the same switch.<br>
-(Insert screenshot of your Packet Tracer setup here)<br>
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/0b1467ce-e10d-42cd-b2c5-4f4a16304c40" />
+
 ________________________________________
 # IP Addressing Table
 Device	VLAN	IP Address	Subnet Mask	Port<br>
@@ -61,9 +61,15 @@ Switch(config-if-range)# exit<br>
 ________________________________________
 # Output (Screenshots)
 •	VLAN configuration on switch<br>
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/c9b9fd45-edf5-4611-b6ce-132e3d54c65f" />
+
 •	PC IP settings<br>
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/e48649bf-0806-4402-b699-382fba3acc58" />
+
 •	Successful ping between PCs in the same VLAN<br>
 •	Failed ping between PCs in different VLANs<br>
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/6585d373-19de-42a8-a386-59292eab0f37" />
+
 ________________________________________
 # Result
 Successfully created and configured VLANs on a managed switch. Verified that only PCs within the same VLAN could communicate with each other.
